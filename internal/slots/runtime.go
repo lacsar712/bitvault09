@@ -119,6 +119,9 @@ type Image struct {
 }
 
 func (img *Image) SeriesName() string {
+	if img == nil {
+		return ""
+	}
 	return img.Series
 }
 
